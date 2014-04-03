@@ -5,7 +5,7 @@
 3 用户可以进行以下两种 HTTP 请求：<br/>
 
 ```
-GET 请求
+POST 请求
 url: /write
 params:
   secret: 对应用户的secret，服务端根据此串找到对应用户。
@@ -16,7 +16,7 @@ params:
   服务端根据secret找到对应用户，在该用户的数据中，对应的 scope 下面，将value写入指定的key。如果key本身已存在，则覆盖数据。
   （每个scope就相当于一个大hash）
 
-POST 请求
+GET 请求
 url: /read
   secret: 对应用户的secret，服务端根据此串找到对应用户。
   scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
