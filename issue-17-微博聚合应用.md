@@ -7,6 +7,6 @@
 1. 用户可使用新浪微博账号登录到此应用
 2. 用户进入此应用后，可以创建多个“聚合记录”（每个聚合记录属于其创建者），每个聚合记录能自己起一个名字
 3. 聚合记录有编辑页和查看页，用户在“聚合记录”的编辑页中，可以以输入微博账号名称的形式，输入多个微博<br/>
-   ![](http://mindpin.oss-cn-hangzhou.aliyuncs.com/image_service/images/VA9DCkov/VA9DCkov.png)
+   ![](http://mindpin.oss-cn-hangzhou.aliyuncs.com/image_service/images/ClOV3XlX/ClOV3XlX.jpg)<br/>
    类似图上这样的感觉，一个个填名字添加。后台保存每个被聚合的微博的ID，这样即使目标改名，聚合依然有效。<br/>
 4. 在聚合记录的查看页中，用户能一页一页地往下刷出被聚合的多个微博的条目，就相当于用户follow了这些微博一样。
