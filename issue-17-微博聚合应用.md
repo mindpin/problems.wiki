@@ -10,3 +10,6 @@
    ![](http://mindpin.oss-cn-hangzhou.aliyuncs.com/image_service/images/VA9DCkov/VA9DCkov1.png)<br/>
    类似图上这样的感觉，一个个填名字添加。后台保存每个被聚合的微博的ID，这样即使目标改名，聚合依然有效。<br/>
 4. 在聚合记录的查看页中，用户能一页一页地往下刷出被聚合的多个微博的条目，就相当于用户follow了这些微博一样。
+
+### 版本库地址
+https://github.com/mindpin/weibo-mashup
