@@ -51,7 +51,7 @@ response:
 
 ```
 GET 请求
-url: /find_by_tag
+url: /find_by_tags
   secret: 对应用户的secret，服务端根据此串找到对应用户。
   scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
   tags: tags 字符串，以英文逗号分隔
