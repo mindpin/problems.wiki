@@ -28,3 +28,20 @@ response:
 ```
 
 同时，此服务需要提供一个 web 界面，用户可以登录后通过这个web界面来查看自己收藏的网页。
+
+
+补充说明
+=======
+scope 的名字是 web_page_collector
+
+url_info
+  url: 要收藏的网页地址，规范和短网址服务的规范相同。
+  title: 网页标题，必填
+  desc: 网页描述，可以为空
+  image_url: 网页代表图片url，可以为空
+  short_url: 调用 short_url 服务的 http api 得到
+  scope: 外键
+
+key_tag
+  key: url_info_id
+  tags: 给 url 打的 tag
