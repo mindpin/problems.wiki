@@ -75,7 +75,7 @@ response:
 }
 ```
 
-key，value 都是字符串。key的取值只允许[A-Za-z0-9]字符，value不限制。
+key，tags 都是字符串。key的取值只允许[A-Za-z0-9]字符，tag不限制但是不能是英文逗号。
 
 当调用jsonp api时，需要把请求放到script标签里，如
 
