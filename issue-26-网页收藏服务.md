@@ -1,0 +1,28 @@
+该服务提供HTTP接口用于收藏网页：
+
+```
+收藏网址：
+POST 请求 
+url: /collect_url
+params:
+  secret: 对应用户的secret，服务端根据此串找到对应用户。
+  url: 要收藏的网页地址，规范和短网址服务的规范相同。
+  title: 网页标题，必填
+  desc: 网页描述，可以为空
+  image_url: 网页代表图片url，可以为空
+  tags: tags 字符串，以英文逗号分隔
+处理方法：
+  服务端根据 secret 找到对应用户，在该用户的数据中，创建 url 收藏记录，并且使用 [[issue-23-tags存储服务]] 来保存tag.
+
+response: 
+{
+  url: 原始url
+  short_url: 短网址
+  title: ..
+  desc: ..
+  image_url: ..
+  tags: ['..', '..', '..'] # 字符串数组
+  user_id:'xxx',
+  user_name:'xxx'
+}
+```
