@@ -32,6 +32,7 @@ response:
 
 补充说明
 =======
+```
 scope 的名字是 web_page_collector
 
 url_info
@@ -45,3 +46,4 @@ url_info
 key_tag
   key: url_info_id
   tags: 给 url 打的 tag
+```
