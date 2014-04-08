@@ -17,7 +17,7 @@ params:
 response: 
 {
   url: 原始url
-  short_url: 短网址
+  short_url: 短网址，调用短网址服务生成
   title: ..
   desc: ..
   image_url: ..
