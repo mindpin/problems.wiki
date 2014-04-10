@@ -41,7 +41,6 @@ url_info
   desc: 网页描述，可以为空
   image_url: 网页代表图片url，可以为空
   short_url: 调用 short_url 服务的 http api 得到
-  scope: 外键
 
 key_tag
   key: url_info_id
