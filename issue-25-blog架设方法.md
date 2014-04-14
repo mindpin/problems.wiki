@@ -1,6 +1,6 @@
 ### 架设方法:
 
-从 https://github.com/kaid/publify 获取代码
+从 https://github.com/kaid/publify 获取代码并执行下列命令
 
 ```bash
 $ cp config/{database.yml.mysql,database.yml} #之后修改database.yml文件
