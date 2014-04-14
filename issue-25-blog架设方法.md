@@ -13,6 +13,8 @@ $ rails s
 
 ----------
 
+### 对publify和simpuleuploads所做的修改:
+
 **对于ckeditor插件simpleuploads的修改:**
   1. [form输入框名](https://github.com/kaid/publify/blob/master/app/assets/javascripts/ckeditor/plugins/simpleuploads/plugin.js#L212)
   2. [ajax上传formData参数名](https://github.com/kaid/publify/blob/master/app/assets/javascripts/ckeditor/plugins/simpleuploads/plugin.js#L1872)
