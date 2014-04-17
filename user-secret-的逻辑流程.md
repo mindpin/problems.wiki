@@ -1,10 +1,10 @@
 经过思路整理觉得关于 user secret 的逻辑如下比较合理
 
-www.mindpin.com 的修改
+4ye.mindpin.com 的修改
 ================
-1 www.mindpin.com 验证API返回的用户信息应该包括 secret
+1 4ye.mindpin.com 验证API返回的用户信息应该包括 secret
 
-2 www.mindpin.com 提供根据secret返回用户信息的API
+2 4ye.mindpin.com 提供根据secret返回用户信息的API
 ```
   url 
     /api/user_info
