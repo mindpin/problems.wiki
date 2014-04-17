@@ -14,7 +14,7 @@ www.mindpin.com 的修改
     secret
   response
     {
-      user_id: user.uid,
+      user_id: user.id,
       secret:  user.secret,
       name:    user.name,
       email:   user.email,
