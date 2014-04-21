@@ -53,6 +53,22 @@ key_tag
 =======
 
 - 需要一个根据 secret 查用户信息的API，且要求能 ajax 跨域访问。
+
+```
+url: http://4ye.mindpin.com/api/user_info
+method: get
+params:
+  secret
+response: 
+  {
+    id: 1004,
+    name: "fushang318",
+    login: "fushang318@gmail.com",
+    email: "fushang318@gmail.com",
+    secret: "xxxxdsfsadfsdfdsfsdfsdf",
+    avatar: "http://4ye.mindpin.com/static_files/uploads/user/avatar/1004/normal_TX9hprsP.jpg"
+}
+```
 - 需要一个 api 检查网址是否收集过：
 
 ```
