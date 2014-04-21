@@ -73,7 +73,7 @@ response:
 
 ```
 检查网址是否已收藏：
-POST 请求 
+GET 请求 
 url: /check_url
 params:
   secret: 对应用户的secret，服务端根据此串找到对应用户。
