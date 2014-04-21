@@ -46,3 +46,50 @@ key_tag
   key: url_info_id
   tags: 给 url 打的 tag
 ```
+
+--------------------
+
+20140421 修改
+=======
+
+- 需要一个根据 secret 查用户信息的API，且要求能 ajax 跨域访问。
+- 需要一个 api 检查网址是否收集过：
+
+```
+检查网址是否已收藏：
+POST 请求 
+url: /check_url
+params:
+  secret: 对应用户的secret，服务端根据此串找到对应用户。
+  url: 要检查的网页地址，规范和短网址服务的规范相同。
+处理方法：
+  服务端根据 secret 找到对应用户，在该用户的数据中，检查传入的 url 是否收藏过.
+
+response: 
+
+# 如果该用户收藏过此网址：
+{
+  collected: true
+  data: {
+    url: 原始url
+    short_url: 短网址，调用短网址服务生成
+    title: ..
+    desc: ..
+    image_url: ..
+    tags: ['..', '..', '..'] # 字符串数组
+    user_id:'xxx',
+    user_name:'xxx'
+    site_url: .. # collect.4ye.me 上对应 show 页面的 url。
+  }
+}
+
+# 如果用户没有收藏过此网址
+{
+  collected: false
+  data: {
+    url: 原始url
+    short_url: 短网址，调用短网址服务生成
+  }
+}
+
+```
