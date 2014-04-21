@@ -91,5 +91,25 @@ response:
     short_url: 短网址，调用短网址服务生成
   }
 }
+```
 
+- 当收集失败时，返回的错误信息需要封装成以下形式：
+```
+状态码：400 （BAD REQUEST）
+{
+  status: 'error'
+  info: '...' # 出错原因，一句话描述
+}
+```
+
+- 给原先的 API 增加修改特性。
+```
+url: /collect_url
+
+参数中增加 
+update，默认为 false
+
+当 update: true 时。
+
+如果网址已收集，则用新信息替换旧信息。
 ```
