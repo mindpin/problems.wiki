@@ -6,7 +6,7 @@
 
 ```
 POST 请求
-url: /like
+url: /api/like
 params:
   secret: 对应用户的secret，服务端根据此串找到对应用户。
   scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
@@ -25,7 +25,7 @@ response:
 
 ```
 POST 请求
-url: /unlike
+url: /api/unlike
 params:
   secret: 对应用户的secret，服务端根据此串找到对应用户。
   scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
@@ -44,7 +44,7 @@ response:
 
 ```
 GET 请求
-url: /like_count
+url: /api/like_count
   scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
   key: key名称(key的取值只允许[A-Za-z0-9]字符)
 处理方法：
