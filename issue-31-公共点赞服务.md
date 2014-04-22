@@ -1,3 +1,8 @@
+#### 版本库
+https://github.com/mindpin/cloud-like
+
+#### 开发说明
+
 现在需要一个web服务，以 mongoDB 作为数据存储后端。此服务具有以下特性：
 
 1 用户使用该服务需通过 mindpin 账号登录此服务（HTTP后台验证方式，实现方法可询问 @fushang318）<br/>
