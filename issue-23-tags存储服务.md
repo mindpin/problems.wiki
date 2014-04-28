@@ -84,3 +84,82 @@ key，tags 都是字符串。key的取值只允许[A-Za-z0-9]字符，tag不限�
 ```
 
 且当前javascript环境里应该存在a_func名称的函数
+
+
+--------------------------
+2014 04 28 新增
+
+
+GET请求，传入一个 scope 和一组 key，返回每个 key 对应的 tags
+```
+GET 请求
+url: /read_tags_of_keys
+  secret: 对应用户的secret，服务端根据此串找到对应用户。
+  scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
+  keys: 用半角逗号分割的多个key组成的字符串
+处理方法：
+  服务端根据 secret 找到对应用户，在该用户的数据中，对应的 scope 下面，取出指定的 key 的 tags
+
+response: 
+{
+  scope: 'xxx'
+  keys: [
+    {
+      key:'xxx', 
+      tags:['xxx', 'xxx', ...],
+      scope:'xxx',
+      user_id:'xxx',
+      user_name:'xxx'
+    }
+  ]
+}
+```
+
+GET请求，传入 secret, scope 和 count ，返回 secret 对应 user 使用最多的 tags （返回个数为 count 个）。
+```
+GET 请求
+url: /read_hot_tags
+  secret: 对应用户的secret，服务端根据此串找到对应用户。
+  scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
+  count: 返回的 tag 的个数
+处理方法：
+  服务端根据 secret 找到对应用户，在该用户的数据中，对应的 scope 下面，按tag使用次数排序，最多的在前面，取出前count个tag信息
+response: 
+
+```
+{
+  scope: 'xxx'
+  tags: [
+    {
+      tag: 'xxx',
+      use_count: 'x'  // 该 tag 在该 scope 下被该用户使用的次数
+      last_use_at: 'xxxx-xx-xx xx:xx:xx' // 最后一次使用时间
+    },
+    ...
+  ],
+  user_id:'xxx',
+  user_name:'xxx'
+}
+```
+GET 请求
+url: /read_recent_tags
+  secret: 对应用户的secret，服务端根据此串找到对应用户。
+  scope: scope名称，可以为空，为空（'' 或 nil）时也对应一个特殊scope。
+  count: 返回的 tag 的个数
+处理方法：
+  服务端根据 secret 找到对应用户，在该用户的数据中，对应的 scope 下面，按tag最近使用时间排序，最近的在前面，取出前count个tag信息
+response: 
+{
+  scope: 'xxx'
+  tags: [
+    {
+      tag: 'xxx',
+      use_count: 'x'  // 该 tag 在该 scope 下被该用户使用的次数
+      last_use_at: 'xxxx-xx-xx xx:xx:xx' // 最后一次使用时间
+    },
+    ...
+  ],
+  user_id:'xxx',
+  user_name:'xxx'
+}
+```
