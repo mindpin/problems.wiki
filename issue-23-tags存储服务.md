@@ -127,7 +127,7 @@ url: /read_hot_tags
   服务端根据 secret 找到对应用户，在该用户的数据中，对应的 scope 下面，按tag使用次数排序，最多的在前面，取出前count个tag信息
 response: 
 
-```
+
 {
   scope: 'xxx'
   tags: [
@@ -141,6 +141,10 @@ response:
   user_id:'xxx',
   user_name:'xxx'
 }
+```
+
+
+GET请求，传入 secret, scope 和 count ，返回 secret 对应 user 最近使用的 tags （返回个数为 count 个）。
 ```
 GET 请求
 url: /read_recent_tags
