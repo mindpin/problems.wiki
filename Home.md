@@ -3,7 +3,3 @@
 [[user secret 的逻辑流程]]
 
 [[rails 开发规范]]
-
-[[分类组件]]
-
-[[MediaResource]]
