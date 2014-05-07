@@ -5,3 +5,5 @@
 [[rails 开发规范]]
 
 [[分类组件]]
+
+[[MediaResource]]
