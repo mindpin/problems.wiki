@@ -12,25 +12,34 @@ class MediaResource
   include Mongoid::Timestamps
 
   # 关联的文件条目
-  field :file_entity_id, type: Integer
+  field :file_entity_id, :type => Integer
+
   # 名称
-  field :name, type: String
+  field :name, :type => String
+
   # 是否是目录
-  field :is_dir, type: Boolean, default: false
+  field :is_dir, :type => Boolean, :default => false
+
   # 父级 MediaResource
-  field :dir_id, type: Integer, default: 0
+  field :dir_id, :type => Integer, :default => 0
+
   # 拥有者
-  field :creator_id, type: Integer
+  field :creator_id, :type => Integer
+
   # 最后被操作时间
-  field :fileops_time, type: DateTime
+  field :fileops_time, :type => DateTime
+
   # 是否已经被删除
-  field :is_removed, type: Boolean, default: false
+  field :is_removed, :type => Boolean, :default => false
+
   # 子级 MediaResource 的数量
-  field :files_count, type: Integer, default: 0
+  field :files_count, :type => Integer, :default => 0
+
   # 所属分类
-  field :category_id, type: Integer
+  field :category_id, :type => Integer
+
   # 所属 scope
-  field :scope,       type: String
+  field :scope,       :type => String
 end
 
 ```
